@@ -1,0 +1,234 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ban Shop – Accueil</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #0f0f0f;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 60px;
+            border-bottom: 1px solid #222;
+        }
+
+        header h1 {
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 300;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #cfa86a;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: auto;
+            color: #cccccc;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 40px;
+            border: 1px solid #cfa86a;
+            color: #cfa86a;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #cfa86a;
+            color: #000;
+        }
+
+        section {
+            padding: 80px 60px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2rem;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #151515;
+            padding: 30px;
+            border: 1px solid #222;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #222;
+            color: #777;
+        }
+.layout {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 60px;
+}
+
+.image-gauche {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+.contenu {
+    flex: 1;
+}
+<main>
+
+    <section class="hero">
+        <div>
+            <h2>Ban Shop</h2>
+            <p>Découvrez des produits haut de gamme sélectionnés avec soin.</p>
+            <a href="fichier2.html" class="btn">Découvrir</a>
+        </div>
+    </section>
+
+    <section class="layout">
+        <img src="image1.png" alt="Illustration" class="image-gauche">
+
+        <div class="contenu">
+            <h3>Nos Services</h3>
+            <p>
+                Produits premium, livraison rapide et vente via Vinted
+                pour répondre à tous vos besoins.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+			.layout {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 60px;
+}
+
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ban Shop</h1>
+    <nav aria-label="Navigation principale">
+        <a href="fichier1.html">Accueil</a>
+        <a href="fichier2.html">Produits</a>
+        <a href="fichier3.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div>
+            <h2>Ban Shop</h2>
+            <p>
+                Decouvrez des produits haut de gamme selectionnes avec soin .
+            </p>
+            <a href="fichier2.html" class="btn">Decouvrir</a>
+        </div>
+    </section>
+
+    <section>
+        <h3 class="section-title">Nos Services</h3>
+
+        <div class="cards">
+            <div class="card">
+                <h4>Produits Premium</h4>
+                <p>Une selection de produits haut de gamme.</p>
+            </div>
+
+            <div class="card">
+                <h4>Livraison Rapide</h4>
+                <p>Expedition rapide et securisee partout en France.</p>
+            </div>
+
+            <div class="card">
+                 <h4>Vinted</h4>
+                <p>Une vente via vinted repondre a vos besoins.</p>
+				
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<footer>
+    © 2026 – Ban Shop | Tous droits reserves é
+</footer>
+
+</body>
+</html>

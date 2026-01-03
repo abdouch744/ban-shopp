@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ban Shop – Vinted</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #0f0f0f;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 60px;
+            border-bottom: 1px solid #222;
+        }
+
+        header h1 {
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 300;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #cfa86a;
+        }
+
+        main {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .btn-vinted {
+            padding: 25px 60px;
+            font-size: 1.4rem;
+            font-weight: 600;
+            border-radius: 50px;
+            background: linear-gradient(135deg, #00b894, #019875);
+            color: white;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(0, 184, 148, 0.4);
+            transition: 0.3s ease;
+        }
+
+        .btn-vinted:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(0, 184, 148, 0.6);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #222;
+            color: #777;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ban Shop</h1>
+    <nav aria-label="Navigation principale">
+        <a href="fichier1.html">Accueil</a>
+        <a href="fichier2.html">Produits</a>
+        <a href="fichier3.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <a href="https://www.vinted.fr/member/276542746-aysko38"
+       class="btn-vinted"
+       target="_blank"
+       rel="noopener noreferrer">
+        Mon profil Vinted
+    </a>
+</main>
+
+<footer>
+    © 2026 – Ban Shop | Tous droits réservés
+</footer>
+
+</body>
+</html>
